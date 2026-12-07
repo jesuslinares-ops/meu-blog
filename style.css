@@ -1,7 +1,7 @@
 
 header {
-  background-color: #007bff;
-  color: #ff0000;
+  background-color: #000000;
+  color: #f70000;
   text-align: center;
   max-width: 800px;
   margin: 0 auto;
@@ -10,8 +10,8 @@ header {
 
 
 main {
-  background-color: #2bff00;
-  color: #ff00aa;
+  background-color: #000000;
+  color: #ffffff;
   max-width: 800px;
   margin: 0 auto;
   padding: 16px;
